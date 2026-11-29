@@ -5,4 +5,4 @@ Group Members and Tasks:
 4. Sabahat Javed 25i-0028 - Sensors
 5. Arsheen Zaidi 25i-2613 - Sensors
 
-IMPORTANT NOTICE: The code in this repository for the CV part uses the Yolo CV crask detection model.
+IMPORTANT NOTICE: The code in this repository for the CV part uses the Yolo CV crack detection model. 
