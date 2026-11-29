@@ -4,3 +4,5 @@ Group Members and Tasks:
 3. Maheen Furqan 25i-0073 - Computer Vision Software
 4. Sabahat Javed 25i-0028 - Sensors
 5. Arsheen Zaidi 25i-2613 - Sensors
+
+IMPORTANT NOTICE: The code in this repository for the CV part uses the Yolo CV crask detection model.
